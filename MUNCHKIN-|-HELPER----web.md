@@ -1,5 +1,3 @@
-# MUNCHKIN | HELPER - /web
-
 A pasta web na raíz do repositório é a pasta onde foi desenvolvida toda a aplicação e acompanhando este README mostrarei como está organizado o conteúdo aqui disponível.
 
 <br>
