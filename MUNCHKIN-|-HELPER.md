@@ -1,5 +1,3 @@
-# MUNCHKIN | HELPER
-
 `Munchkin | Helper` é uma aplicação Web com responsividade mobile com um conteúdo que auxiliará com o desenvolvimento da partida!
 
 <strong>Atenção: </strong>esta aplicação não tem como objetivo substituir o jogo original.
